@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# INDUSTRAK — Manufacturing Website
 
-## Getting Started
+A responsive company website concept for a precision manufacturing business. It introduces the company, its capabilities, industries, products, production process, quality approach, and contact/quote flow.
 
-First, run the development server:
+> **Demo content:** Company facts, people, milestones, and other business details currently shown on the site are fictional sample content. Replace them with verified information before using this as a real company website.
+
+## Features
+
+- Manufacturing-focused landing page with capability, process, industry, product, quality, news, and quote sections.
+- Company profile page with vision, mission, values, milestones, facilities, and leadership.
+- Responsive layouts and optimized local images using Next.js Image.
+- Built with the Next.js App Router, React, TypeScript, and Tailwind CSS.
+
+## Getting started
+
+### Requirements
+
+- Node.js 20.9 or later
+- npm
+
+### Install and run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run lint` | Run ESLint |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build locally |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+src/
+  app/                 App Router pages and global styles
+  components/          Reusable page sections and UI components
+public/
+  images/              Site imagery
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The main page is at `src/app/page.tsx`; the company profile is at `src/app/about/page.tsx`. Most homepage sections are composed from components in `src/components/`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Customize the site
 
-## Deploy on Vercel
+1. Replace the sample company copy and data in the page components under `src/app/` and `src/components/`.
+2. Replace the images in `public/images/` with assets you have permission to use. Keep the filenames in sync with their references in the components, or update those references.
+3. Update contact details, quote links, metadata, and branding before deployment.
+4. Run `npm run lint` and `npm run build` to validate your changes.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is a Next.js application and can be deployed to any platform that supports Next.js. For Vercel, import the repository and use the default Next.js build settings.
+
+## License
+
+No license has been added yet. If you want others to reuse, modify, or redistribute this project, choose and add an appropriate license before publishing it as reusable open source.

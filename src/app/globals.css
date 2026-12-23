@@ -1,26 +1,207 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand Colors */
+  --brand-navy: #0b2b4e;
+  --brand-navy-deep: #071e38;
+  --brand-navy-overlay: rgba(11, 43, 78, 0.86);
+  --brand-blue-social: #224b8b;
+
+  /* Accent Colors (Orange / Gold) */
+  --brand-orange: #f5812c;
+  --brand-orange-hover: #df6d1c;
+  --brand-gold: #f4a261;
+  --brand-gold-hover: #e58e49;
+
+  /* Surfaces & Backgrounds */
+  --surface-white: #ffffff;
+  --surface-muted: #f6f6f6;
+  --surface-topbar: #777e82;
+  --surface-hero-overlay: rgba(10, 14, 20, 0.42);
+  --color-process-line: rgba(255, 255, 255, 0.32);
+
+  /* Text Colors */
+  --ink-heading: #292e3d;
+  --ink-body: #5e626d;
+  --ink-muted: #6a6d6a;
+  --ink-inverse: #ffffff;
+  --ink-inverse-muted: #c9d2dc;
+  --ink-inverse-subtle: #bfc3c8;
+
+  /* Typography */
+  --font-family-sans: var(--font-poppins), "Poppins", system-ui, -apple-system, sans-serif;
+
+  /* Type Scale (mapped to Figma Desktop - 8 proportions) */
+  --fs-topbar: 0.75rem;
+  --fs-eyebrow: 1rem;
+  --fs-body-sm: 0.875rem;
+  --fs-body: 0.9375rem;
+  --fs-card-title: 1.125rem;
+  --fs-nav: 1.125rem;
+  --fs-quote-phone: 1.375rem;
+  --fs-step-title: 1.375rem;
+  --fs-section-h2: clamp(1.875rem, 3.2vw, 2.75rem);
+  --fs-stat-value: clamp(2.125rem, 3.2vw, 3rem);
+  --fs-hero-h1: clamp(2.25rem, 5.2vw, 4.375rem);
+
+  /* Aliases kept for var() references */
+  --color-navy-primary: var(--brand-navy);
+  --color-surface-white: var(--surface-white);
+  --color-text-body: var(--ink-body);
+  --color-text-heading: var(--ink-heading);
+  --color-accent-orange: var(--brand-orange);
+  --text-body: var(--fs-body);
+  --text-step-title: var(--fs-step-title);
+  --text-section-h2: var(--fs-section-h2);
+  --text-stat-value: var(--fs-stat-value);
+  --text-hero-h1: var(--fs-hero-h1);
+
+  /* Line Heights */
+  --leading-hero: 1.12;
+  --leading-heading: 1.2;
+  --leading-relaxed: 1.6;
+
+  /* Spacing & Layout */
+  --container-max: 75rem;
+  --container-pad-x: 1.5rem;
+  --section-py: 5rem;
+  --section-py-mobile: 3.5rem;
+  --topbar-height: 2.25rem;
+  --navbar-height: 6.25rem;
+  --navbar-bar-height: 5rem;
+
+  /* Radii */
+  --rad-btn: 0.5rem;
+  --rad-pill: 9999px;
+  --rad-step-arrow: 0.125rem;
+  --rad-icon-box: 0.125rem;
+
+  /* Shadows */
+  --elev-quote: 0 10px 30px rgba(11, 43, 78, 0.16);
+  --elev-card-hover: 0 14px 32px rgba(11, 43, 78, 0.1);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Colors */
+  --color-navy: var(--brand-navy);
+  --color-navy-deep: var(--brand-navy-deep);
+  --color-navy-overlay: var(--brand-navy-overlay);
+  --color-blue-social: var(--brand-blue-social);
+  --color-orange: var(--brand-orange);
+  --color-orange-hover: var(--brand-orange-hover);
+  --color-gold: var(--brand-gold);
+  --color-gold-hover: var(--brand-gold-hover);
+  --color-surface: var(--surface-white);
+  --color-surface-muted: var(--surface-muted);
+  --color-topbar-bg: var(--surface-topbar);
+  --color-hero-overlay: var(--surface-hero-overlay);
+  --color-heading: var(--ink-heading);
+  --color-body: var(--ink-body);
+  --color-muted: var(--ink-muted);
+  --color-inverse: var(--ink-inverse);
+  --color-inverse-muted: var(--ink-inverse-muted);
+  --color-inverse-subtle: var(--ink-inverse-subtle);
+
+  /* Fonts */
+  --font-sans: var(--font-family-sans);
+  --font-mono: var(--font-family-sans);
+
+  /* Font Sizes (distinct names from colors so bg-* and text-* never collide) */
+  --text-topbar-sm: var(--fs-topbar);
+  --text-eyebrow: var(--fs-eyebrow);
+  --text-body-sm: var(--fs-body-sm);
+  --text-body-base: var(--fs-body);
+  --text-card-title: var(--fs-card-title);
+  --text-nav: var(--fs-nav);
+  --text-quote-phone: var(--fs-quote-phone);
+  --text-step: var(--fs-step-title);
+  --text-section: var(--fs-section-h2);
+  --text-stat: var(--fs-stat-value);
+  --text-hero: var(--fs-hero-h1);
+
+  /* Radii */
+  --radius-btn: var(--rad-btn);
+  --radius-pill: var(--rad-pill);
+  --radius-step-arrow: var(--rad-step-arrow);
+  --radius-icon-box: var(--rad-icon-box);
+
+  /* Shadows */
+  --shadow-quote: var(--elev-quote);
+  --shadow-card-hover: var(--elev-card-hover);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-surface-white);
+  color: var(--color-text-body);
+  font-family: var(--font-family-sans);
+  overflow-x: hidden;
+}
+
+.site-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad-x);
+}
+
+@media (min-width: 1280px) {
+  .site-container {
+    padding-inline: 0;
+  }
+}
+
+.navbar-navy-wing {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 28px 100%);
+}
+
+.navbar-navy-inner {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 24px 100%);
+}
+
+.section-heading {
+  font-size: var(--text-section-h2);
+  line-height: var(--leading-heading);
+  color: var(--color-text-heading);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.section-eyebrow {
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  color: var(--brand-orange);
+  line-height: 1.5;
+}
+
+.process-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 43, 78, 0.9) 0%,
+    rgba(11, 43, 78, 0.84) 55%,
+    rgba(11, 43, 78, 0.88) 100%
+  );
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 14, 20, 0.5) 0%,
+    rgba(10, 14, 20, 0.44) 55%,
+    rgba(10, 14, 20, 0.58) 100%
+  );
+}
+
+/* Supaya judul section tidak tertutup navbar sticky */
+section[id] {
+  scroll-margin-top: 7.25rem;
+}
+
+@media (min-width: 1024px) {
+  section[id] {
+    scroll-margin-top: 8.5rem;
+  }
 }
