@@ -18,47 +18,38 @@ export function HeroSection() {
         <div aria-hidden="true" className="hero-overlay absolute inset-0" />
 
         <div className="relative z-10 site-container py-20 lg:py-28 text-center flex flex-col items-center">
-          <h1 className="max-w-[62rem] text-inverse font-bold tracking-[-0.02em] leading-[var(--leading-hero)] text-[length:var(--text-hero-h1)]">
+          <h1 className="max-w-[62rem] text-inverse font-bold tracking-[-0.02em] leading-[var(--leading-hero)] text-[1.875rem] sm:text-[length:var(--text-hero-h1)] text-balance">
             Precision Manufacturing
-            <br />
+            <br className="hidden sm:block" />{" "}
             for Industrial Excellence
           </h1>
 
           <p className="mt-6 max-w-[49rem] text-inverse/95 text-[length:var(--text-body)] sm:text-[1.0625rem] leading-[var(--leading-relaxed)] font-normal">
-            Providing complete design, build, and supply services for hotels,
-            restaurants, and cafés with premium quality and trusted reliability.
+            Precision machining, custom manufacturing, assembly, and inspection
+            for automotive, energy, and heavy industry.
           </p>
 
-          {/* Notched Orange CTA with Floating Cursor Badge */}
-          <div className="mt-8 relative inline-block group">
-            <Link
-              href="#contact"
-              className="relative inline-flex items-center justify-start w-[215px] h-[46px] pl-5 pr-12 text-inverse font-medium text-body-sm transition-transform group-hover:-translate-y-0.5"
-            >
-              <Image
-                src="/images/icons/cta-button-shape.svg"
-                alt=""
-                width={215}
-                height={46}
-                className="absolute inset-0 w-full h-full pointer-events-none select-none"
-              />
-              <span className="relative z-10">Contact Us Now</span>
-            </Link>
+          {/* Orange CTA with cursor badge inside */}
+          <Link
+            href="/#contact"
+            className="group mt-9 inline-flex h-14 items-center gap-5 rounded-btn bg-orange pl-7 pr-2.5 text-base font-semibold text-inverse transition-colors hover:bg-orange-hover"
+          >
+            <span>Contact Us Now</span>
             <Image
               src="/images/icons/cta-cursor-badge.svg"
               alt=""
               width={36}
-              height={33}
-              className="absolute -bottom-[14px] -right-[9px] w-9 h-[33px] pointer-events-none select-none transition-transform group-hover:scale-110"
+              height={36}
+              className="h-9 w-9 shrink-0 object-contain transition-transform group-hover:scale-110"
             />
-          </div>
+          </Link>
         </div>
       </div>
 
       {/* Stats Bar */}
       <div className="w-full bg-navy text-inverse">
         <div className="site-container py-8 lg:py-9">
-          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-y-8 gap-x-6 text-center">
+          <dl className="grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-6 text-center">
             {STATS.map((stat) => (
               <div key={stat.label} className="flex flex-col items-center">
                 <dt className="order-2 mt-2 text-body-sm text-inverse/90 font-normal">

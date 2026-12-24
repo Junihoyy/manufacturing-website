@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CAPABILITIES } from "@/data/landing";
-import { EyebrowBadgeIcon, RightArrowIcon } from "./Icons";
+import { EyebrowBadgeIcon, RightArrowIcon } from "@/components/ui/Icons";
 
 export function CapabilitiesSection() {
   return (

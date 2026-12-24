@@ -197,7 +197,13 @@ body {
 
 /* Supaya judul section tidak tertutup navbar sticky */
 section[id] {
-  scroll-margin-top: 7.25rem;
+  scroll-margin-top: 5.25rem;
+}
+
+@media (min-width: 640px) {
+  section[id] {
+    scroll-margin-top: 7.25rem;
+  }
 }
 
 @media (min-width: 1024px) {

@@ -5,14 +5,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { CONTACT_INFO, SOCIAL_LINKS } from "@/data/landing";
-import { CloseIcon, MenuIcon } from "./Icons";
+import { CloseIcon, MenuIcon } from "@/components/ui/Icons";
 
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Services", href: "/#services" },
-  { label: "Products", href: "/#products" },
-  { label: "Contact Us", href: "/#contact" },
+  { label: "Services", href: "/services" },
+  { label: "Products", href: "/products" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 export function Navbar() {
@@ -22,7 +22,7 @@ export function Navbar() {
   return (
     <header className="w-full sticky top-0 z-50 bg-surface shadow-sm">
       {/* Top Utility Bar */}
-      <div className="bg-topbar-bg text-inverse">
+      <div className="hidden sm:block bg-topbar-bg text-inverse">
         <div className="mx-auto max-w-[90rem] px-4 sm:px-6 lg:px-9 h-9 flex items-center justify-between gap-4 text-topbar-sm text-inverse font-medium">
           <div className="flex items-center gap-4 sm:gap-8 min-w-0">
             <a

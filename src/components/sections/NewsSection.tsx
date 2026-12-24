@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { SectionHeading } from "@/components/SectionHeading";
+import { SectionHeading } from "@/components/ui/SectionHeading";
 
 // Berita contoh (fiktif) untuk kebutuhan demo.
 const [featured, ...others] = [

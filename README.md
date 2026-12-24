@@ -1,64 +1,85 @@
-# INDUSTRAK — Manufacturing Website
+# INDUSTRAK — Corporate Website Template
 
-A responsive company website concept for a precision manufacturing business. It introduces the company, its capabilities, industries, products, production process, quality approach, and contact/quote flow.
+A multi-page corporate website for a precision manufacturing company, built with Next.js and Tailwind CSS.
 
-> **Demo content:** Company facts, people, milestones, and other business details currently shown on the site are fictional sample content. Replace them with verified information before using this as a real company website.
+> **Note:** INDUSTRAK is a fictional company. All names, figures, products, news, and contact details are sample data for demonstration only.
+
+![Home page preview](docs/screenshot-home.png)
+
+
+## Pages
+
+| Route | Content |
+|---|---|
+| `/` | Hero, stats, about, capabilities, process, industries, products, quality control, news, quote form |
+| `/about` | Company profile, vision and mission, values, milestones, facilities, leadership |
+| `/services` | Four services with scope and specifications, quote requirements, FAQ |
+| `/products` | Product catalog with category filter |
+| `/contact` | Contact channels, quote form, working hours, map |
 
 ## Features
 
-- Manufacturing-focused landing page with capability, process, industry, product, quality, news, and quote sections.
-- Company profile page with vision, mission, values, milestones, facilities, and leadership.
-- Responsive layouts and optimized local images using Next.js Image.
-- Built with the Next.js App Router, React, TypeScript, and Tailwind CSS.
+- Responsive layout for mobile, tablet, and desktop
+- Reusable UI components (page banner, call-to-action band, product card)
+- Color, type, and radius tokens defined in `globals.css`
+- SEO basics: page metadata, Open Graph image, sitemap, robots, favicon
+- Custom 404 page
 
-## Getting started
+## Tech Stack
 
-### Requirements
+- [Next.js](https://nextjs.org/) (App Router)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
 
-- Node.js 20.9 or later
-- npm
+## Getting Started
 
-### Install and run locally
+Requires Node.js 20.9 or newer.
 
 ```bash
+git clone https://github.com/Junihoyy/manufacturing-website.git
+cd industrak-web
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Available scripts
+To create a production build:
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the local development server |
-| `npm run lint` | Run ESLint |
-| `npm run build` | Create a production build |
-| `npm run start` | Serve the production build locally |
-
-## Project structure
-
-```text
-src/
-  app/                 App Router pages and global styles
-  components/          Reusable page sections and UI components
-public/
-  images/              Site imagery
+```bash
+npm run build
+npm start
 ```
 
-The main page is at `src/app/page.tsx`; the company profile is at `src/app/about/page.tsx`. Most homepage sections are composed from components in `src/components/`.
+## Environment Variables
 
-## Customize the site
+| Variable | Description | Default |
+|---|---|---|
+| `NEXT_PUBLIC_SITE_URL` | Public site URL, used by the sitemap and robots file | `http://localhost:3000` |
 
-1. Replace the sample company copy and data in the page components under `src/app/` and `src/components/`.
-2. Replace the images in `public/images/` with assets you have permission to use. Keep the filenames in sync with their references in the components, or update those references.
-3. Update contact details, quote links, metadata, and branding before deployment.
-4. Run `npm run lint` and `npm run build` to validate your changes.
+## Project Structure
 
-## Deployment
+```
+app/            Routes, metadata files, and global styles
+components/     Sections, layout, and reusable UI
+data/           Site content (company info, products, URL)
+public/images/  Photos and icons
+```
 
-This is a Next.js application and can be deployed to any platform that supports Next.js. For Vercel, import the repository and use the default Next.js build settings.
+## Customization
+
+- **Brand colors:** edit the variables at the top of `globals.css`.
+- **Company info, stats, and services on Home:** `data/landing.ts`
+- **Product catalog:** `data/products.ts`
+- **Other page text:** the `page.tsx` file of each route
+
+## Limitations
+
+- The quote form has no backend. It opens the visitor's email app with the message filled in. Replace `sales@example.com` in `QuoteSection.tsx`.
+- The map is a Google Maps embed of a general area.
 
 ## License
 
-No license has been added yet. If you want others to reuse, modify, or redistribute this project, choose and add an appropriate license before publishing it as reusable open source.
+The source code is released under the [MIT License](LICENSE).
+
+The INDUSTRAK name, logo, and images are not covered by the MIT License. Replace them with your own assets before using this template.

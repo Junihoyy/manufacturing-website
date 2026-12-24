@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
-import { Footer } from "@/components/FooterSection";
-import { Navbar } from "@/components/Navbar";
-import { SectionHeading } from "@/components/SectionHeading";
+import { Footer } from "@/components/layout/FooterSection";
+import { Navbar } from "@/components/layout/Navbar";
+import { CtaBand } from "@/components/ui/CtaBand";
+import { PageBanner } from "@/components/ui/PageBanner";
+import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const metadata: Metadata = {
   title: "About Us | INDUSTRAK",
@@ -59,31 +60,11 @@ export default function AboutPage() {
       <Navbar />
       <main className="flex-1 w-full">
         {/* Page banner */}
-        <section className="relative isolate bg-navy text-inverse">
-          <Image
-            src="/images/about-banner.png"
-            alt=""
-            fill
-            priority
-            sizes="100vw"
-            className="-z-20 object-cover"
-          />
-          <div aria-hidden="true" className="process-overlay absolute inset-0 -z-10" />
-          <div className="site-container py-16 md:py-24">
-            <nav aria-label="Breadcrumb" className="text-body-sm text-inverse-muted">
-              <Link href="/" className="hover:text-orange">
-                Home
-              </Link>
-              <span className="mx-2">/</span>
-              <span aria-current="page" className="text-orange">
-                About
-              </span>
-            </nav>
-            <h1 className="mt-4 max-w-2xl text-section font-semibold leading-tight">
-              A Manufacturing Partner That Works From Your Drawing
-            </h1>
-          </div>
-        </section>
+        <PageBanner
+          current="About"
+          title="A Manufacturing Partner That Works From Your Drawing"
+          image="/images/about-banner.png"
+        />
 
         {/* Overview */}
         <section className="py-14 md:py-20">
@@ -232,18 +213,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* CTA */}
-        <section className="bg-orange py-12 text-inverse">
-          <div className="site-container flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-            <h2 className="text-step font-semibold">Have a part that needs to be made?</h2>
-            <Link
-              href="/#contact"
-              className="self-start rounded-btn bg-navy px-6 py-3 font-semibold transition-colors hover:bg-navy-deep"
-            >
-              Request a Quote
-            </Link>
-          </div>
-        </section>
+        <CtaBand title="Have a part that needs to be made?" />
       </main>
       <Footer />
     </>

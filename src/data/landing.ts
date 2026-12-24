@@ -1,9 +1,3 @@
-export interface NavItem {
-  label: string;
-  href: string;
-  isActive?: boolean;
-}
-
 export interface StatItem {
   value: string;
   label: string;
@@ -49,18 +43,18 @@ export const CONTACT_INFO = {
   quotePhoneHref: "tel:+62956765432",
   email: "industrak@gmail.com",
   emailHref: "mailto:industrak@gmail.com",
-  location: "Jakarta, Jawa Barat",
+  location: "Bekasi, Jawa Barat",
 } as const;
 
 export const SOCIAL_LINKS = [
   {
     name: "Instagram",
-    href: "#contact",
+    href: "/contact",
     icon: "/images/icons/icon-instagram.svg",
   },
   {
     name: "Facebook",
-    href: "#contact",
+    href: "/contact",
     icon: "/images/icons/icon-facebook.svg",
   },
   {
@@ -74,14 +68,6 @@ export const SOCIAL_LINKS = [
     icon: "/images/icons/icon-email-circle.svg",
   },
 ] as const;
-
-export const NAV_ITEMS: NavItem[] = [
-  { label: "Home", href: "#home", isActive: true },
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Products", href: "#process" },
-  { label: "Contact Us", href: "#contact" },
-];
 
 export const STATS: StatItem[] = [
   { value: "120+", label: "Manufacturing Projects" },
@@ -112,7 +98,7 @@ export const CAPABILITIES: CapabilityItem[] = [
       "High-accuracy machining processes designed to meet strict industrial tolerances and specifications.",
     image: "/images/capability-machining.png",
     imageAlt: "CNC milling spindle performing precision metal machining",
-    href: "#contact",
+    href: "/services#precision-machining",
   },
   {
     title: "Custom Manufacturing",
@@ -120,23 +106,23 @@ export const CAPABILITIES: CapabilityItem[] = [
       "Tailored manufacturing solutions developed to match specific project and production requirements.",
     image: "/images/capability-custom.png",
     imageAlt: "Engineers inspecting custom machined metal components",
-    href: "#contact",
+    href: "/services#custom-manufacturing",
   },
   {
     title: "Production Assembly",
     description:
-      "Efficient assembly processes ensuring consistency, reliability, and scalable production output and good.",
+      "Efficient assembly processes ensuring consistency, reliability, and scalable production output.",
     image: "/images/capability-assembly.png",
     imageAlt: "Factory technicians assembling equipment along a production line",
-    href: "#contact",
+    href: "/services#production-assembly",
   },
   {
     title: "Quality Inspection",
     description:
-      "Comprehensive inspection and testing to ensure every product meets defined quality standards and good.",
+      "Comprehensive inspection and testing to ensure every product meets defined quality standards.",
     image: "/images/capability-inspection.png",
     imageAlt: "Inspector measuring a precision part with digital calipers",
-    href: "#contact",
+    href: "/services#quality-inspection",
   },
 ];
 
@@ -172,37 +158,37 @@ export const INDUSTRIES: IndustryItem[] = [
   {
     title: "Automotive",
     description:
-      "Manufacturing precision components and assemblies for automotive production systems.",
+      "Shafts, housings, and brackets for vehicle and component production lines.",
     icon: "automotive",
   },
   {
     title: "Heavy Industry",
     description:
-      "Manufacturing precision components and assemblies for automotive production systems.",
+      "Replacement parts and welded structures for heavy-duty machinery.",
     icon: "heavy",
   },
   {
     title: "Energy & Utilities",
     description:
-      "Manufacturing precision components and assemblies for automotive production systems.",
+      "Flanges, couplings, and pump components for plant maintenance.",
     icon: "energy",
   },
   {
     title: "Manufacturing OEM",
     description:
-      "Manufacturing precision components and assemblies for automotive production systems.",
+      "Repeat-batch components and sub-assemblies built to your drawings.",
     icon: "oem",
   },
   {
     title: "Construction",
     description:
-      "Manufacturing precision components and assemblies for automotive production systems.",
+      "Fabricated brackets, frames, and fittings for project sites.",
     icon: "construction",
   },
   {
     title: "Industrial Equipment",
     description:
-      "Manufacturing precision components and assemblies for automotive production systems.",
+      "Machine bases, rollers, and assemblies for equipment builders.",
     icon: "equipment",
   },
 ];

@@ -6,7 +6,7 @@ import {
   RightArrowIcon,
   RobotArmIcon,
   VerifiedSealIcon,
-} from "./Icons";
+} from "@/components/ui/Icons";
 
 export function AboutSection() {
   return (
@@ -107,7 +107,7 @@ export function AboutSection() {
           </div>
 
           <Link
-            href="#services"
+            href="/about"
             className="mt-9 inline-flex items-center gap-2.5 rounded-btn bg-orange hover:bg-orange-hover text-inverse text-body-sm font-medium px-5 py-2.5 transition-colors"
           >
             <span>Read More</span>

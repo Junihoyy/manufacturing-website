@@ -7,7 +7,7 @@ import {
   IndustrialEquipmentIcon,
   ManufacturingOemIcon,
   OilBarrelIcon,
-} from "./Icons";
+} from "@/components/ui/Icons";
 
 function IndustryIcon({ type }: { type: IndustryItem["icon"] }) {
   const cls = "h-12 w-12 text-gold";

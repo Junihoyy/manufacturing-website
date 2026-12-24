@@ -1,14 +1,21 @@
-import { AboutSection } from "@/components/AboutSection";
-import { CapabilitiesSection } from "@/components/CapabilitiesSection";
-import { Footer } from "@/components/FooterSection";
-import { HeroSection } from "@/components/HeroSection";
-import { IndustriesSection } from "@/components/IndustriesSection";
-import { Navbar } from "@/components/Navbar";
-import { NewsSection } from "@/components/NewsSection";
-import { ProcessSection } from "@/components/ProcessSection";
-import { ProductsSection } from "@/components/ProductsSection";
-import { QualitySection } from "@/components/QualitySection";
-import { QuoteSection } from "@/components/QuoteSection";
+import type { Metadata } from "next";
+import { AboutSection } from "@/components/sections/AboutSection";
+import { CapabilitiesSection } from "@/components/sections/CapabilitiesSection";
+import { Footer } from "@/components/layout/FooterSection";
+import { HeroSection } from "@/components/sections/HeroSection";
+import { IndustriesSection } from "@/components/sections/IndustriesSection";
+import { Navbar } from "@/components/layout/Navbar";
+import { NewsSection } from "@/components/sections/NewsSection";
+import { ProcessSection } from "@/components/sections/ProcessSection";
+import { ProductsSection } from "@/components/sections/ProductsSection";
+import { QualitySection } from "@/components/sections/QualitySection";
+import { QuoteSection } from "@/components/sections/QuoteSection";
+
+export const metadata: Metadata = {
+  title: "INDUSTRAK | Precision Manufacturing",
+  description:
+    "Precision machining, custom manufacturing, production assembly, and quality inspection.",
+};
 
 export default function HomePage() {
   return (

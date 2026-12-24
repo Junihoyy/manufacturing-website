@@ -1,3 +1,5 @@
+import { CONTACT_INFO } from "@/data/landing";
+
 const columns = [
   {
     title: "Company",
@@ -5,13 +7,14 @@ const columns = [
       ["About", "/about"],
       ["Quality", "/#quality"],
       ["News", "/#news"],
+      ["Contact Us", "/contact"],
     ],
   },
   {
     title: "Offering",
     links: [
-      ["Services", "/#services"],
-      ["Products", "/#products"],
+      ["Services", "/services"],
+      ["Products", "/products"],
       ["Request a Quote", "/#contact"],
     ],
   },
@@ -45,9 +48,9 @@ export function Footer() {
 
         <address className="text-body-sm not-italic leading-relaxed">
           <p className="mb-4 text-base font-semibold text-inverse">Contact</p>
-          <p>Jakarta, Jawa Barat</p>
-          <p>0813 9909 6871</p>
-          <p>industrak@gmail.com</p>
+          <p>{CONTACT_INFO.location}</p>
+          <p>{CONTACT_INFO.phone}</p>
+          <p>{CONTACT_INFO.email}</p>
         </address>
       </div>
 
